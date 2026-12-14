@@ -4,6 +4,10 @@ Fast, offline-first bill & receipt splitter for Android — featuring on-device 
 
 ---
 
+<p align="center">
+  <img src="assets/splitty-icon.svg" alt="Splitty App Icon" width="112" height="112" />
+</p>
+
 ## Download
 
 - **Latest Release:** [**Download `Splitty-v1.0.0-test.apk`**](https://github.com/lollllz/splitty/releases/latest)
