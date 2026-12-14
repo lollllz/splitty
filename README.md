@@ -10,11 +10,11 @@ Fast, offline-first bill & receipt splitter and personal spending tracker for An
 
 ## Download
 
-- **Latest Release:** [**Download `Splitty-v1.1.0.apk`**](https://github.com/lollllz/splitty/releases/latest) *(21 MB signed release • ARM64 & ARMv7)*
+- **Latest Release:** [**Download `Splitty-v1.1.1.apk`**](https://github.com/lollllz/splitty/releases/latest) *(21 MB signed release • ARM64 & ARMv7)*
 - **Requirements:** Android 8.0+ (API 26 or higher)
 
 ### Quick Install Steps
-1. Open the [**Latest Release**](https://github.com/lollllz/splitty/releases/latest) page and tap **`Splitty-v1.1.0.apk`**.
+1. Open the [**Latest Release**](https://github.com/lollllz/splitty/releases/latest) page and tap **`Splitty-v1.1.1.apk`**.
 2. Open the downloaded `.apk` file on your Android phone.
 3. If prompted, tap **Allow from this source** (required once for APKs outside Google Play) and tap **Install**.
 
